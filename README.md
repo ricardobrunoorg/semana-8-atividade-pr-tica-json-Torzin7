@@ -5,15 +5,15 @@ Nesta atividade, você fazer exercícios de programação para vai praticar a ma
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome:Heitor Henrique Gonçalves
+- Matricula:924375
 
 ## Prints do console do navegador
 
-<<  COLOQUE A IMAGEM - LISTAGEM DE TÍTULOS - AQUI >>
+<<  COLOQUE A IMAGEM -![Listagem](listagem.png) - AQUI >>
 
-<<  COLOQUE A IMAGEM - CÁLCULO DE MÉDIAS - AQUI >>
+<<  COLOQUE A IMAGEM - ![Médias](media.png) - AQUI >>
 
-<<  COLOQUE A IMAGEM - RESUMO DE VERIFICAÇÕES (SOME E EVERY) - AQUI >>
+<<  COLOQUE A IMAGEM - ![Verificações](some_every.png) - AQUI >>
 
-<<  COLOQUE A IMAGEM - PÁGINA COM O RESUMO - AQUI >>
+<<  COLOQUE A IMAGEM - ![Página](pagina.png) - AQUI >>
